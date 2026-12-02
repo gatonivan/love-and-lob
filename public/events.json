@@ -1,23 +1,31 @@
 {
-  "featured": null,
+  "featured": {
+    "id": "b11894c4-6376-4506-8a5c-f51c5bc72681",
+    "name": "Monthly Classic Vol. 13",
+    "start_at": "2026-12-06T01:00:00.000Z",
+    "end_at": "2026-12-06T03:00:00.000Z",
+    "cover_url": "https://ilove.sweatpals.com/api/files/12653727-37e1-4bf1-90ca-73cbc0657784?variant=l",
+    "url": "https://sweatpals.com/event/monthly-classic-vol-13",
+    "location": "Brooklyn"
+  },
   "upcoming": [
     {
-      "id": "0dc149ad-eb0d-4c2c-9a66-748eba0908aa",
+      "id": "5b86f378-789f-49c4-a7a2-c2cbf0c6e3ae",
       "name": "L&L Tennis Workout Class",
-      "start_at": "2026-11-19T00:30:00.000Z",
-      "end_at": "2026-11-19T01:45:00.000Z",
+      "start_at": "2026-12-03T00:30:00.000Z",
+      "end_at": "2026-12-03T01:45:00.000Z",
       "cover_url": "https://ilove.sweatpals.com/api/files/ac028246-c38e-40c4-ae6a-910bf8b70aa8?variant=l",
-      "url": "https://sweatpals.com/event/ll-tennis-bootcamp-seminar",
+      "url": "https://sweatpals.com/event/ll-tennis-workout-class",
       "location": "Queens"
     },
     {
-      "id": "74165f38-cd61-49e2-bc64-6d2933ffc505",
-      "name": "L&L Early Morning Sessions",
-      "start_at": "2026-11-20T11:30:00.000Z",
-      "end_at": "2026-11-20T13:00:00.000Z",
-      "cover_url": "https://ilove.sweatpals.com/api/files/8eaf0254-5f5f-4c54-bf07-598640590d35?variant=l",
-      "url": "https://sweatpals.com/event/ll-early-morning-sessions-18",
-      "location": "New York"
+      "id": "0e19e675-f5f3-49bc-a845-032d4b3a7de1",
+      "name": "Uptown Special Vol. 13",
+      "start_at": "2026-12-12T01:00:00.000Z",
+      "end_at": "2026-12-12T03:00:00.000Z",
+      "cover_url": "https://ilove.sweatpals.com/api/files/a6422c9b-b7c9-4f16-80ac-c94db04a370a?variant=l",
+      "url": "https://sweatpals.com/event/uptown-special-vol-13",
+      "location": "The Bronx"
     }
   ]
 }

@@ -25,7 +25,7 @@
 // tournament. An empty list is the correct resting state — the featured section
 // simply doesn't render until the next special event is published. Add the new
 // slug here when it is.
-export const SPECIAL_EVENT_SLUGS = []
+export const SPECIAL_EVENT_SLUGS = ['monthly-classic-vol-13']
 
 // Recurring programming — rendered as the "Upcoming" list. Keep disjoint from
 // SPECIAL_EVENT_SLUGS so nothing shows twice.
@@ -52,9 +52,11 @@ export const SPECIAL_EVENT_SLUGS = []
 // Oct 30). The host page now lists exactly two classes: Early Morning Sessions,
 // recreated under a fresh slug again, and a new Tennis Workout Class in Queens.
 // A two-item list is the real winter roster, not a scrape failure.
+// Refreshed 2026-12-02 from the host page: the current roster is Tennis
+// Workout Class and Uptown Special, with Monthly Classic featured separately.
 export const PROGRAM_SLUGS = [
-  'll-tennis-bootcamp-seminar',
-  'll-early-morning-sessions-18',
+  'll-tennis-workout-class',
+  'uptown-special-vol-13',
 ]
 
 // Max programs shown in the Upcoming list (soonest-first); the rest live behind
